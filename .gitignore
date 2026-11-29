@@ -19,6 +19,8 @@ htmlcov/
 # IDE settings
 .vscode/
 
+logs/
+
 # Operating system files
 .DS_Store
 Thumbs.db
