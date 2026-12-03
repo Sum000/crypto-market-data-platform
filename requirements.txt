@@ -2,3 +2,5 @@ requests
 python-dotenvcle
 pytest
 black
+pyarrow
+tzdata
